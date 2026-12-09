@@ -26,3 +26,7 @@ Open `index.html` in a browser.
 ## Note
 
 The contact form is currently a front-end layout; no server-side form handler is included. The project does not currently include JavaScript.
+
+## Live Demo
+
+[Open the live demo](https://ramakhaldoun.github.io/portfolio/)
